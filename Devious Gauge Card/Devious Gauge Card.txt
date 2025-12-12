@@ -38,7 +38,7 @@ Kwikset - key gauge measurements
 
 Kwikset - key pin sizes
 
-805 736 675 614 651 500 439
+805 736 675 614 561 500 439
 
  7   6   5   4   3   2   1
 

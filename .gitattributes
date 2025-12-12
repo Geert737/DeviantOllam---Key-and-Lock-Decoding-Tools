@@ -1,2 +1,20 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Treat common design/image formats as binary to avoid
+# accidental EOL normalization and expensive diffs.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.pdf binary
+*.psd binary
+*.dwg binary
+*.dgn binary
+*.dxf binary
+*.ai binary
+
+# Explicitly mark text formats
+*.svg text
+*.txt text eol=lf
